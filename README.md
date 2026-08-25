@@ -1,2 +1,13 @@
 # avalia-o-das-aulas-
 descrição de como foi as aulas 
+Este repositório reúne as atividades desenvolvidas durante as aulas de Excel, incluindo exercícios e planilhas produzidas ao longo do curso. O objetivo é registrar a evolução do aprendizado sobre organização de dados, utilização de fórmulas, formatação de planilhas e outras ferramentas essenciais da Microsoft. Durante as aulas de Excel, tive a oportunidade de aprender diversos recursos que são muito importantes para a organização e o tratamento de informações. Ao longo das atividades, conheci as principais ferramentas do programa e compreendi como utilizá-las de forma prática para criar planilhas organizadas, claras e eficientes.
+
+Aprenda a inserir e editar dados, formatar células, ajustar a largura de linhas e colunas, utilizar diferentes tipos de fontes e alinhamentos, aplicar bordas e núcleos para melhorar a apresentação das planilhas e organizar as informações de maneira mais visual. Além disso, aprendi a criar tabelas, ordenar dados, utilizar filtros e conhecer funções e fórmulas básicas, que facilitam cálculos e automatizam tarefas que seriam muito mais demoradas se fossem feitas manualmente.
+
+Outro aprendizado importante foi entender como o Excel pode ser utilizado em diferentes áreas, como administração, educação, meio ambiente, comércio e controle financeiro. Percebo que essa ferramenta é muito útil tanto para a vida acadêmica quanto para o mercado de trabalho, pois permite organizar grandes quantidades de informações de forma rápida e precisa.
+
+No início das aulas, senti um pouco de dificuldade para compreender algumas funções e comandos, já que muitos deles eram novos para mim. No entanto, conforme fui realizando os exercícios e praticando durante as aulas, passei a entender melhor o funcionamento do programa e a utilizar seus recursos com mais facilidade. A cada atividade concluída, sentimos que estava evoluindo e adquirindo mais confiança para desenvolver planilhas de maneira independente.
+
+Aprender Excel também me fez perceber a importância da organização, da atenção aos detalhes e do raciocínio lógico. Muitas vezes foi necessário analisar os dados com cuidado para aplicar corretamente as ferramentas e obter o resultado esperado. Esse processo contribuiu para desenvolver minha capacidade de resolver problemas e trabalhar de forma mais organizada.
+
+Considero essa experiência muito importante para minha formação, pois adquiri conhecimentos que poderão ser utilizados em trabalhos escolares, projetos, pesquisas e também em minha futura vida profissional. Além de aprender a utilizar uma ferramenta amplamente empregada em empresas e instituições, desenvolver habilidades que certamente serão úteis em diversas situações do dia a dia.
